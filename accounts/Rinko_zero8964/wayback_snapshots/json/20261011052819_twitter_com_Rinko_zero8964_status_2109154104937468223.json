@@ -1,0 +1,312 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2108493312311316694",
+    "created_at": "2026-10-11T05:28:19.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T06:28:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109154104937468223"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1944351426827735040",
+          "start": 0,
+          "username": "kiss_u_back"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109154104937468223",
+    "in_reply_to_user_id": "1944351426827735040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108493312311316694",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kiss_u_back 这个好适合好好看显得特别有气质"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2108493293650952192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULferNbwAAjYbC.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2108493293629952001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULferIbUAExkGH.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2108493293629915136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULferIawAAQKQJ.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2108493312311316694",
+        "created_at": "2026-10-11T05:28:19.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:28:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109154104937468223"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1944351426827735040",
+              "start": 0,
+              "username": "kiss_u_back"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109154104937468223",
+        "in_reply_to_user_id": "1944351426827735040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108493312311316694",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kiss_u_back 这个好适合好好看显得特别有气质"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108493293650952192",
+            "3_2108493293629952001",
+            "3_2108493293629915136"
+          ]
+        },
+        "author_id": "1944351426827735040",
+        "conversation_id": "2108493312311316694",
+        "created_at": "2026-10-09T09:42:34.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:42:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108493312311316694"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/29uaBjqlx6",
+              "end": 28,
+              "expanded_url": "https://x.com/kiss_u_back/status/2108493312311316694/photo/1",
+              "media_key": "3_2108493293650952192",
+              "start": 5,
+              "url": "https://t.co/29uaBjqlx6"
+            },
+            {
+              "display_url": "pic.x.com/29uaBjqlx6",
+              "end": 28,
+              "expanded_url": "https://x.com/kiss_u_back/status/2108493312311316694/photo/1",
+              "media_key": "3_2108493293629952001",
+              "start": 5,
+              "url": "https://t.co/29uaBjqlx6"
+            },
+            {
+              "display_url": "pic.x.com/29uaBjqlx6",
+              "end": 28,
+              "expanded_url": "https://x.com/kiss_u_back/status/2108493312311316694/photo/1",
+              "media_key": "3_2108493293629915136",
+              "start": 5,
+              "url": "https://t.co/29uaBjqlx6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108493312311316694",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108493293650952192"
+          },
+          {
+            "media_key": "3_2108493293629952001"
+          },
+          {
+            "media_key": "3_2108493293629915136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1269,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "假发到了 https://t.co/29uaBjqlx6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2109154104937468223",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 790,
+          "following_count": 732,
+          "like_count": 17867,
+          "listed_count": 1,
+          "media_count": 197,
+          "tweet_count": 8767
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-13T11:01:50.000Z",
+        "description": "死在2025年3月28号\n已阳痿 勿骚扰\n请礼貌沟通 侮辱词见到就毕业🎓\n不卖不卖不卖",
+        "id": "1944351426827735040",
+        "is_identity_verified": false,
+        "location": "火星",
+        "most_recent_tweet_id": "2108979694855209008",
+        "name": "我的泪口是心非",
+        "pinned_tweet_id": "1989765441888424290",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944351426827735040/1773041876",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032342364212379650/Ir3K5fHP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1997,
+          "following_count": 220,
+          "like_count": 2123,
+          "listed_count": 2,
+          "media_count": 518,
+          "tweet_count": 1868
+        },
+        "url": "",
+        "username": "kiss_u_back",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

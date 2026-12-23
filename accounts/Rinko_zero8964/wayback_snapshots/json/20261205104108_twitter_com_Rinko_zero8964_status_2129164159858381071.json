@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2129065177329062392",
+    "created_at": "2026-12-05T10:41:08.000Z",
+    "display_text_range": [
+      10,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T11:41:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129164159858381071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "84137423",
+          "start": 0,
+          "username": "tindagui"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129164159858381071",
+    "in_reply_to_user_id": "84137423",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129065177329062392",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tindagui 别，肾上腺素多了会高血压要出事的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2129065158626725888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYv1e0ObUAAYsgw.jpg",
+        "width": 1080
+      },
+      {
+        "height": 800,
+        "media_key": "3_2129065168034471936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYv1fXRaIAAVfb5.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2129065177329062392",
+        "created_at": "2026-12-05T10:41:08.000Z",
+        "display_text_range": [
+          10,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T11:41:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129164159858381071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "84137423",
+              "start": 0,
+              "username": "tindagui"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129164159858381071",
+        "in_reply_to_user_id": "84137423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129065177329062392",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tindagui 别，肾上腺素多了会高血压要出事的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129065158626725888",
+            "3_2129065168034471936"
+          ]
+        },
+        "author_id": "84137423",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2129065177329062392",
+        "created_at": "2026-12-05T04:07:49.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T05:07:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129065177329062392"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Qao5iH7Qv2",
+              "end": 44,
+              "expanded_url": "https://x.com/tindagui/status/2129065177329062392/photo/1",
+              "media_key": "3_2129065158626725888",
+              "start": 21,
+              "url": "https://t.co/Qao5iH7Qv2"
+            },
+            {
+              "display_url": "pic.x.com/Qao5iH7Qv2",
+              "end": 44,
+              "expanded_url": "https://x.com/tindagui/status/2129065177329062392/photo/2",
+              "media_key": "3_2129065168034471936",
+              "start": 21,
+              "url": "https://t.co/Qao5iH7Qv2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129065177329062392",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129065158626725888"
+          },
+          {
+            "media_key": "3_2129065168034471936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 429,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一瓶共有400mgdxm和200mgPE https://t.co/Qao5iH7Qv2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2129164159858381071",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 819,
+          "following_count": 746,
+          "like_count": 18481,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8912
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-10-21T19:07:43.000Z",
+        "description": "💊🈹\n老婆：@w1ndyui\n没有回fo请私信\n喜欢塔菲自行避雷~\n如果冒犯到你请告诉我删掉那条推文",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 6,
+                "username": "w1ndyui"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tindagui",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tindagui",
+                "start": 0,
+                "url": "https://t.co/NeSwQIgt5a"
+              }
+            ]
+          }
+        },
+        "id": "84137423",
+        "is_identity_verified": false,
+        "location": "tg:tindagui8964",
+        "most_recent_tweet_id": "2129156559305658651",
+        "name": "我的悲傷是水做的",
+        "pinned_tweet_id": "2111840783846552066",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/84137423/1795416205",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124705601888677889/5LoW_-1b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333,
+          "following_count": 450,
+          "like_count": 448,
+          "listed_count": 2,
+          "media_count": 35,
+          "tweet_count": 1094
+        },
+        "url": "https://t.co/NeSwQIgt5a",
+        "username": "tindagui",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

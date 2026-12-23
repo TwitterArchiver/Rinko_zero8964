@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126863230073192448"
+      ],
+      "media_source_tweet_id": [
+        "2126863242324812127"
+      ]
+    },
+    "author_id": "1849043039496617984",
+    "conversation_id": "2128293211512918339",
+    "created_at": "2026-12-03T01:00:18.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T02:00:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128293211512918339"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1776109513734762496",
+          "start": 3,
+          "username": "nao_mamamimimi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2MuGWVpgHg",
+          "end": 43,
+          "expanded_url": "https://x.com/nao_mamamimimi/status/2126863242324812127/photo/1",
+          "media_key": "3_2126863230073192448",
+          "start": 20,
+          "url": "https://t.co/2MuGWVpgHg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128293211512918339",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126863230073192448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2753
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126863242324812127",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @nao_mamamimimi: https://t.co/2MuGWVpgHg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126863230073192448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQi1tJaQAA80D5.jpg",
+        "width": 1885
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126863230073192448"
+          ],
+          "media_source_tweet_id": [
+            "2126863242324812127"
+          ]
+        },
+        "author_id": "1849043039496617984",
+        "conversation_id": "2128293211512918339",
+        "created_at": "2026-12-03T01:00:18.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T02:00:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128293211512918339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1776109513734762496",
+              "start": 3,
+              "username": "nao_mamamimimi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MuGWVpgHg",
+              "end": 43,
+              "expanded_url": "https://x.com/nao_mamamimimi/status/2126863242324812127/photo/1",
+              "media_key": "3_2126863230073192448",
+              "start": 20,
+              "url": "https://t.co/2MuGWVpgHg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128293211512918339",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126863230073192448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2753
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126863242324812127",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @nao_mamamimimi: https://t.co/2MuGWVpgHg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126863230073192448"
+          ]
+        },
+        "author_id": "1776109513734762496",
+        "conversation_id": "2126863242324812127",
+        "created_at": "2026-11-29T02:18:06.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:18:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126863242324812127"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2MuGWVpgHg",
+              "end": 23,
+              "expanded_url": "https://x.com/nao_mamamimimi/status/2126863242324812127/photo/1",
+              "media_key": "3_2126863230073192448",
+              "start": 0,
+              "url": "https://t.co/2MuGWVpgHg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126863242324812127",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126863230073192448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 930,
+          "impression_count": 85659,
+          "like_count": 13666,
+          "quote_count": 14,
+          "reply_count": 2,
+          "retweet_count": 2753
+        },
+        "reply_settings": "following",
+        "text": "https://t.co/2MuGWVpgHg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2128293211512918339",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 736,
+          "like_count": 18414,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8898
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-05T04:48:44.000Z",
+        "description": "=naomama=Yukiko=Yori=kk👁️18｜artist\n🚫AI/REPRINT WITHOUTAU THORIZATION\n@Yukiko_kkkkkkkk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 85,
+                "start": 69,
+                "username": "Yukiko_kkkkkkkk"
+              }
+            ]
+          }
+        },
+        "id": "1776109513734762496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128105977908216290",
+        "name": "脑酱酱",
+        "pinned_tweet_id": "2126863242324812127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776109513734762496/1792791474",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1776109829729452032/GW4w9V0p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2971,
+          "following_count": 290,
+          "like_count": 2691,
+          "listed_count": 5,
+          "media_count": 82,
+          "tweet_count": 410
+        },
+        "url": "",
+        "username": "nao_mamamimimi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

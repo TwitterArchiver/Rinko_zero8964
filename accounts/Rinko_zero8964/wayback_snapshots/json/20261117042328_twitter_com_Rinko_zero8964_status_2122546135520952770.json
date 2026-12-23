@@ -1,0 +1,554 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2122198624709087416",
+    "created_at": "2026-11-17T04:23:28.000Z",
+    "display_text_range": [
+      15,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:23:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122546135520952770"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1986452594206838785",
+          "start": 0,
+          "username": "Idontselldrug"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122546135520952770",
+    "in_reply_to_user_id": "1986452594206838785",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122198624709087416",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Idontselldrug 氛围好呀vvv也潮"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 382564,
+        "height": 3840,
+        "media_key": "13_2122193703888736256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122193703888736256/img/PxuqsaPmAJV_aSem.jpg",
+        "public_metrics": {
+          "view_count": 241
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122193703888736256/vid/avc1/1080x1920/okyYadAmedVEQkPt.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122193703888736256/pl/EwwgHImykoarT7N4.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122193703888736256/vid/avc1/320x568/b7Kdqeu3SZgluGA6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122193703888736256/vid/avc1/720x1280/7dzh_nX4wqjGme2F.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122193703888736256/vid/avc1/2160x3840/qogi3objfXH_PV_5.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122193703888736256/vid/avc1/480x852/7gn6r4kEhfLbDw0q.mp4"
+          }
+        ],
+        "width": 2160
+      },
+      {
+        "height": 2544,
+        "media_key": "3_2122194110350245888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXOMTKvaQAA9GTd.jpg",
+        "width": 3392
+      },
+      {
+        "duration_ms": 647797,
+        "height": 3840,
+        "media_key": "13_2122196404420636672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122196404420636672/img/nQhVif0z6XMnIq_S.jpg",
+        "public_metrics": {
+          "view_count": 24
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122196404420636672/vid/avc1/1080x1920/lKNzzoSVrsrRayrt.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122196404420636672/vid/avc1/320x568/i9lbTeEdk_-hg3_a.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122196404420636672/vid/avc1/480x852/WHbJqBPOehAhOsZl.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122196404420636672/pl/vOZvDj0_zq3zGSBU.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122196404420636672/vid/avc1/720x1280/SNYAc31IiyUHEJYy.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122196404420636672/vid/avc1/2160x3840/LRHG8E67m6y9Zx9f.mp4"
+          }
+        ],
+        "width": 2160
+      },
+      {
+        "duration_ms": 195687,
+        "height": 3840,
+        "media_key": "13_2122198125456859136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122198125456859136/img/3id0O7GzCYlYRNrn.jpg",
+        "public_metrics": {
+          "view_count": 8
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122198125456859136/vid/avc1/320x568/5HRxaSJd-umYY-lg.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122198125456859136/vid/avc1/480x852/LunDokLzOpDperWl.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122198125456859136/vid/avc1/1080x1920/dO01Bv8FBbu7v5Gd.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122198125456859136/vid/avc1/2160x3840/f8CJ35XxvhntyDp8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122198125456859136/vid/avc1/720x1280/JWXdtDWEACFIRaxA.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122198125456859136/pl/1pNDf8aWa_Kn2XYl.m3u8"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2122198624709087416",
+        "created_at": "2026-11-17T04:23:28.000Z",
+        "display_text_range": [
+          15,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:23:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122546135520952770"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1986452594206838785",
+              "start": 0,
+              "username": "Idontselldrug"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122546135520952770",
+        "in_reply_to_user_id": "1986452594206838785",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122198624709087416",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Idontselldrug 氛围好呀vvv也潮"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122193703888736256",
+            "3_2122194110350245888",
+            "13_2122196404420636672",
+            "13_2122198125456859136"
+          ]
+        },
+        "author_id": "1986452594206838785",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Jimi Hendrix",
+              "id": "993590045150883840",
+              "name": "Jimi Hendrix"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "Jimi Hendrix",
+              "id": "993590045150883840",
+              "name": "Jimi Hendrix"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Rock",
+              "id": "806571747730341888",
+              "name": "Rock"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Rock",
+              "id": "806571747730341888",
+              "name": "Rock"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Jimi Hendrix",
+              "id": "993590045150883840",
+              "name": "Jimi Hendrix"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Classic Rock",
+              "id": "1108100469778345984",
+              "name": "Classic rock"
+            }
+          }
+        ],
+        "conversation_id": "2122198624709087416",
+        "created_at": "2026-11-16T05:22:35.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T06:22:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122198624709087416"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qkAgALwVHO",
+              "end": 119,
+              "expanded_url": "https://x.com/Idontselldrug/status/2122198624709087416/video/1",
+              "media_key": "13_2122193703888736256",
+              "start": 96,
+              "url": "https://t.co/qkAgALwVHO"
+            },
+            {
+              "display_url": "pic.x.com/qkAgALwVHO",
+              "end": 119,
+              "expanded_url": "https://x.com/Idontselldrug/status/2122198624709087416/photo/2",
+              "media_key": "3_2122194110350245888",
+              "start": 96,
+              "url": "https://t.co/qkAgALwVHO"
+            },
+            {
+              "display_url": "pic.x.com/qkAgALwVHO",
+              "end": 119,
+              "expanded_url": "https://x.com/Idontselldrug/status/2122198624709087416/video/3",
+              "media_key": "13_2122196404420636672",
+              "start": 96,
+              "url": "https://t.co/qkAgALwVHO"
+            },
+            {
+              "display_url": "pic.x.com/qkAgALwVHO",
+              "end": 119,
+              "expanded_url": "https://x.com/Idontselldrug/status/2122198624709087416/video/4",
+              "media_key": "13_2122198125456859136",
+              "start": 96,
+              "url": "https://t.co/qkAgALwVHO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122198624709087416",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122193703888736256"
+          },
+          {
+            "media_key": "3_2122194110350245888"
+          },
+          {
+            "media_key": "13_2122196404420636672"
+          },
+          {
+            "media_key": "13_2122198125456859136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 663,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "买了一件很嬉皮士的大衣，穿去看jimi hendrix tribute，路上好多人夸我衣服好看，哈哈\n这个乐队的吉他手一个长得像andrew huberman，一个长得像verity那个男的 https://t.co/qkAgALwVHO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2122546135520952770",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 792,
+          "following_count": 729,
+          "like_count": 18039,
+          "listed_count": 2,
+          "media_count": 198,
+          "tweet_count": 8819
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-06T15:16:27.000Z",
+        "description": "人在加拿大 埃德蒙顿的推友快来找我玩\n逃生舱@elonlovedea",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 22,
+                "username": "elonlovedea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/vvv8964",
+                "end": 23,
+                "expanded_url": "https://ngl.link/vvv8964",
+                "start": 0,
+                "url": "https://t.co/ZuiIe1Py6G"
+              }
+            ]
+          }
+        },
+        "id": "1986452594206838785",
+        "is_identity_verified": false,
+        "location": "Edmonton, Alberta",
+        "most_recent_tweet_id": "2122508436021895202",
+        "name": "VVV从头再来",
+        "pinned_tweet_id": "1997035332123132028",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1986452594206838785/1776620101",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986552442054680576/cG9RcShi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1749,
+          "following_count": 358,
+          "like_count": 4867,
+          "listed_count": 1,
+          "media_count": 788,
+          "tweet_count": 5092
+        },
+        "url": "https://t.co/ZuiIe1Py6G",
+        "username": "Idontselldrug",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

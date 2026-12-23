@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2126600904359219711",
+    "created_at": "2026-11-28T10:57:36.000Z",
+    "display_text_range": [
+      29,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T11:57:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126631591120367982"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1697036587710971904",
+          "start": 0,
+          "username": "Ouroboros_723"
+        },
+        {
+          "end": 28,
+          "id": "1859400296943996928",
+          "start": 15,
+          "username": "123321aaawww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126631591120367982",
+    "in_reply_to_user_id": "1697036587710971904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126602178630451417",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ouroboros_723 @123321aaawww 30盒omg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2126600904359219711",
+        "created_at": "2026-11-28T10:57:36.000Z",
+        "display_text_range": [
+          29,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:57:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126631591120367982"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1697036587710971904",
+              "start": 0,
+              "username": "Ouroboros_723"
+            },
+            {
+              "end": 28,
+              "id": "1859400296943996928",
+              "start": 15,
+              "username": "123321aaawww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126631591120367982",
+        "in_reply_to_user_id": "1697036587710971904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126602178630451417",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ouroboros_723 @123321aaawww 30盒omg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1697036587710971904",
+        "conversation_id": "2126600904359219711",
+        "created_at": "2026-11-28T09:00:44.000Z",
+        "display_text_range": [
+          14,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:00:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126602178630451417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1859400296943996928",
+              "start": 0,
+              "username": "123321aaawww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126602178630451417",
+        "in_reply_to_user_id": "1859400296943996928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126601426965340553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@123321aaawww 我开心了我一下买了30盒 这是天堂呐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2126631591120367982",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 807,
+          "following_count": 733,
+          "like_count": 18207,
+          "listed_count": 2,
+          "media_count": 200,
+          "tweet_count": 8858
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-31T00:00:43.000Z",
+        "description": "追奉为何？",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ouroboros_723/…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ouroboros_723/clo",
+                "start": 0,
+                "url": "https://t.co/1QClB9iAw4"
+              }
+            ]
+          }
+        },
+        "id": "1697036587710971904",
+        "is_identity_verified": false,
+        "location": "愚人船",
+        "most_recent_tweet_id": "2126602250885947500",
+        "name": "林情",
+        "pinned_tweet_id": "1726721552123842970",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1697036587710971904/1693442040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007729414914670592/GRRcIgp3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1691,
+          "following_count": 236,
+          "like_count": 4548,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 279
+        },
+        "url": "https://t.co/1QClB9iAw4",
+        "username": "Ouroboros_723",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-21T00:56:01.000Z",
+        "description": "",
+        "id": "1859400296943996928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126609283542589708",
+        "name": "所有人都是我精神世界里幻想出来的",
+        "pinned_tweet_id": "2123831583539118435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1859400296943996928/1760285566",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039280977588203520/rCBzL3Nh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 37,
+          "like_count": 3981,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 363
+        },
+        "url": "",
+        "username": "123321aaawww",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

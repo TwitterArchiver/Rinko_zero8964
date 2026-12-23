@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2134593836878012417"
+      ],
+      "media_source_tweet_id": [
+        "2134593847430975818"
+      ]
+    },
+    "author_id": "1849043039496617984",
+    "conversation_id": "2134950171410846039",
+    "created_at": "2026-12-21T09:52:40.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T10:52:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134950171410846039"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 39,
+          "start": 19,
+          "tag": "NEEDY_GIRL_OVERDOSE"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1686011017921175554",
+          "start": 3,
+          "username": "vriXQyX7_SSRB"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/a47OFlCMne",
+          "end": 63,
+          "expanded_url": "https://x.com/vriXQyX7_SSRB/status/2134593847430975818/photo/1",
+          "media_key": "16_2134593836878012417",
+          "start": 40,
+          "url": "https://t.co/a47OFlCMne"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134950171410846039",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "16_2134593836878012417"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 135
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134593847430975818",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vriXQyX7_SSRB: #NEEDY_GIRL_OVERDOSE https://t.co/a47OFlCMne"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 498,
+        "media_key": "16_2134593836878012417",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HZ-ZyPraIAEep1z.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HZ-ZyPraIAEep1z.mp4"
+          }
+        ],
+        "width": 498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2134593836878012417"
+          ],
+          "media_source_tweet_id": [
+            "2134593847430975818"
+          ]
+        },
+        "author_id": "1849043039496617984",
+        "conversation_id": "2134950171410846039",
+        "created_at": "2026-12-21T09:52:40.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T10:52:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134950171410846039"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 19,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1686011017921175554",
+              "start": 3,
+              "username": "vriXQyX7_SSRB"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a47OFlCMne",
+              "end": 63,
+              "expanded_url": "https://x.com/vriXQyX7_SSRB/status/2134593847430975818/photo/1",
+              "media_key": "16_2134593836878012417",
+              "start": 40,
+              "url": "https://t.co/a47OFlCMne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134950171410846039",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2134593836878012417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 135
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134593847430975818",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vriXQyX7_SSRB: #NEEDY_GIRL_OVERDOSE https://t.co/a47OFlCMne"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2134593836878012417"
+          ]
+        },
+        "author_id": "1686011017921175554",
+        "conversation_id": "2134593847430975818",
+        "created_at": "2026-12-20T10:16:46.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T11:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134593847430975818"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 0,
+              "tag": "NEEDY_GIRL_OVERDOSE"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/a47OFlCMne",
+              "end": 44,
+              "expanded_url": "https://x.com/vriXQyX7_SSRB/status/2134593847430975818/photo/1",
+              "media_key": "16_2134593836878012417",
+              "start": 21,
+              "url": "https://t.co/a47OFlCMne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134593847430975818",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "16_2134593836878012417"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 7323,
+          "like_count": 951,
+          "quote_count": 5,
+          "reply_count": 2,
+          "retweet_count": 135
+        },
+        "reply_settings": "everyone",
+        "text": "#NEEDY_GIRL_OVERDOSE https://t.co/a47OFlCMne"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2134950171410846039",
+        "name": "Rinko",
+        "pinned_tweet_id": "2131892650597077093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 848,
+          "following_count": 784,
+          "like_count": 19254,
+          "listed_count": 1,
+          "media_count": 215,
+          "tweet_count": 9084
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-31T13:48:56.000Z",
+        "description": "ぴえんです",
+        "id": "1686011017921175554",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134910695766642962",
+        "name": "ramuuuuuuuuuuu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686011017921175554/1794895449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122569335810256896/Adji5jB-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 31,
+          "like_count": 8751,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 102
+        },
+        "url": "",
+        "username": "vriXQyX7_SSRB",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

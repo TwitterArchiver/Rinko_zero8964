@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2131121734241640448"
+      ],
+      "media_source_tweet_id": [
+        "2131121777426538846"
+      ]
+    },
+    "author_id": "1849043039496617984",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2131193978003624164",
+    "created_at": "2026-12-11T01:06:54.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T02:06:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131193978003624164"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2123915579299872769",
+          "start": 3,
+          "username": "GunsFanatics1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B9qUGhyxyp",
+          "end": 57,
+          "expanded_url": "https://x.com/GunsFanatics1/status/2131121777426538846/video/1",
+          "media_key": "13_2131121734241640448",
+          "start": 34,
+          "url": "https://t.co/B9qUGhyxyp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131193978003624164",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2131121734241640448"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 269
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131121777426538846",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GunsFanatics1: Anyone hungry? https://t.co/B9qUGhyxyp"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13583,
+        "height": 1280,
+        "media_key": "13_2131121734241640448",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131121734241640448/img/8lunPSAXpU2zaENv.jpg",
+        "public_metrics": {
+          "view_count": 6643
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131121734241640448/vid/avc1/320x568/LOPO9qFAqDVhxlkK.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131121734241640448/vid/avc1/480x852/FQYrMEuxPnJSCc-C.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131121734241640448/vid/avc1/720x1280/LgyF8nwYCamA8Qi6.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131121734241640448/pl/_sGfOwBZHNGF_H4I.m3u8?tag=14&v=f30"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131121734241640448"
+          ],
+          "media_source_tweet_id": [
+            "2131121777426538846"
+          ]
+        },
+        "author_id": "1849043039496617984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2131193978003624164",
+        "created_at": "2026-12-11T01:06:54.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T02:06:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131193978003624164"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2123915579299872769",
+              "start": 3,
+              "username": "GunsFanatics1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B9qUGhyxyp",
+              "end": 57,
+              "expanded_url": "https://x.com/GunsFanatics1/status/2131121777426538846/video/1",
+              "media_key": "13_2131121734241640448",
+              "start": 34,
+              "url": "https://t.co/B9qUGhyxyp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131193978003624164",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2131121734241640448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 269
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131121777426538846",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GunsFanatics1: Anyone hungry? https://t.co/B9qUGhyxyp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131121734241640448"
+          ]
+        },
+        "author_id": "2123915579299872769",
+        "conversation_id": "2131121777426538846",
+        "created_at": "2026-12-10T20:20:00.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T21:20:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131121777426538846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B9qUGhyxyp",
+              "end": 38,
+              "expanded_url": "https://x.com/GunsFanatics1/status/2131121777426538846/video/1",
+              "media_key": "13_2131121734241640448",
+              "start": 15,
+              "url": "https://t.co/B9qUGhyxyp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131121777426538846",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2131121734241640448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 179,
+          "impression_count": 17132,
+          "like_count": 1396,
+          "quote_count": 13,
+          "reply_count": 19,
+          "retweet_count": 269
+        },
+        "reply_settings": "everyone",
+        "text": "Anyone hungry? https://t.co/B9qUGhyxyp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2131193978003624164",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 755,
+          "like_count": 18666,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8950
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-20T23:06:09.000Z",
+        "description": "",
+        "id": "2123915579299872769",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131167679322947835",
+        "name": "Guns Fanatics",
+        "pinned_tweet_id": "2130992908388229120",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123916051792498688/XjPhMPzu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9648,
+          "following_count": 1324,
+          "like_count": 24,
+          "listed_count": 4,
+          "media_count": 61,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "GunsFanatics1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

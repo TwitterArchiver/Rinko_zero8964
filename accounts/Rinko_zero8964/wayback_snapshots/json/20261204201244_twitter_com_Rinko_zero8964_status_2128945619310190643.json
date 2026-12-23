@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120938081574608896"
+      ],
+      "media_source_tweet_id": [
+        "2120939373562847704"
+      ]
+    },
+    "author_id": "1849043039496617984",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128945619310190643",
+    "created_at": "2026-12-04T20:12:44.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T21:12:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128945619310190643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1996177553422520320",
+          "start": 3,
+          "username": "AydenW42638"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Jg9crUTfpM",
+          "end": 51,
+          "expanded_url": "https://x.com/AydenW42638/status/2120939373562847704/video/1",
+          "media_key": "13_2120938081574608896",
+          "start": 28,
+          "url": "https://t.co/Jg9crUTfpM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128945619310190643",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2120938081574608896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120939373562847704",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AydenW42638: 沐雨遗言开源了孩子们 https://t.co/Jg9crUTfpM"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1935894,
+        "height": 480,
+        "media_key": "13_2120938081574608896",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120938081574608896/img/aB2Q2oV6cCqegLYD.jpg",
+        "public_metrics": {
+          "view_count": 21963
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120938081574608896/vid/avc1/478x270/rTFpTv27Ok4NKyDJ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120938081574608896/vid/avc1/638x360/2dfwHX1i6oshmG3k.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120938081574608896/vid/avc1/852x480/ndSMpOLhAMtwm-hD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120938081574608896/pl/jDUGeZTmwCMZt7tV.m3u8"
+          }
+        ],
+        "width": 852
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120938081574608896"
+          ],
+          "media_source_tweet_id": [
+            "2120939373562847704"
+          ]
+        },
+        "author_id": "1849043039496617984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128945619310190643",
+        "created_at": "2026-12-04T20:12:44.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:12:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128945619310190643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1996177553422520320",
+              "start": 3,
+              "username": "AydenW42638"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Jg9crUTfpM",
+              "end": 51,
+              "expanded_url": "https://x.com/AydenW42638/status/2120939373562847704/video/1",
+              "media_key": "13_2120938081574608896",
+              "start": 28,
+              "url": "https://t.co/Jg9crUTfpM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128945619310190643",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120938081574608896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120939373562847704",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AydenW42638: 沐雨遗言开源了孩子们 https://t.co/Jg9crUTfpM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120938081574608896"
+          ]
+        },
+        "author_id": "1996177553422520320",
+        "conversation_id": "2120939373562847704",
+        "created_at": "2026-11-12T17:58:46.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T18:58:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120939373562847704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Jg9crUTfpM",
+              "end": 34,
+              "expanded_url": "https://x.com/AydenW42638/status/2120939373562847704/video/1",
+              "media_key": "13_2120938081574608896",
+              "start": 11,
+              "url": "https://t.co/Jg9crUTfpM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120939373562847704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120938081574608896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 160,
+          "impression_count": 38980,
+          "like_count": 228,
+          "quote_count": 5,
+          "reply_count": 9,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "沐雨遗言开源了孩子们 https://t.co/Jg9crUTfpM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2128945619310190643",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 814,
+          "following_count": 740,
+          "like_count": 18473,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8907
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-03T11:20:00.000Z",
+        "description": "Eng/cn/扶她~/赌狗😢/🚪88/已成年所有发布内容均自愿/赌狗实盘实录/线下可聊",
+        "id": "1996177553422520320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121497456898908303",
+        "name": "nekostar（接单版",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048418455985242112/CfKMqUUI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 873,
+          "following_count": 472,
+          "like_count": 3508,
+          "listed_count": 5,
+          "media_count": 109,
+          "tweet_count": 944
+        },
+        "url": "",
+        "username": "AydenW42638",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

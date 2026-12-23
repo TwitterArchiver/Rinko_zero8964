@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2133768396605169706",
+    "created_at": "2026-12-18T07:41:51.000Z",
+    "display_text_range": [
+      25,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T08:41:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133830085342007726"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1244543552652054528",
+          "start": 0,
+          "username": "Fisssh712"
+        },
+        {
+          "end": 24,
+          "id": "1243590342911410176",
+          "start": 11,
+          "username": "pancakepchan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133830085342007726",
+    "in_reply_to_user_id": "1244543552652054528",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133768396605169706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fisssh712 @pancakepchan 我真得找人弄你了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2133768385951625216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZyrCrWa8AA34Mg.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2133768396605169706",
+        "created_at": "2026-12-18T07:41:51.000Z",
+        "display_text_range": [
+          25,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T08:41:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133830085342007726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1244543552652054528",
+              "start": 0,
+              "username": "Fisssh712"
+            },
+            {
+              "end": 24,
+              "id": "1243590342911410176",
+              "start": 11,
+              "username": "pancakepchan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133830085342007726",
+        "in_reply_to_user_id": "1244543552652054528",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133768396605169706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fisssh712 @pancakepchan 我真得找人弄你了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133768385951625216"
+          ]
+        },
+        "author_id": "1244543552652054528",
+        "conversation_id": "2133768396605169706",
+        "created_at": "2026-12-18T03:36:43.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T04:36:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133768396605169706"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 60,
+              "start": 55,
+              "tag": "禁忌之爱"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6RvkP8LE6t",
+              "end": 84,
+              "expanded_url": "https://x.com/Fisssh712/status/2133768396605169706/photo/1",
+              "media_key": "3_2133768385951625216",
+              "start": 61,
+              "url": "https://t.co/6RvkP8LE6t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133768396605169706",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133768385951625216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 6689,
+          "like_count": 160,
+          "quote_count": 2,
+          "reply_count": 29,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "“晶哥，加上我，你今年就能领到奖金了吧？”\n\n“放心，再缺业绩也不会抓你。奖金的事，我再找几个毒虫就是了。”\n#禁忌之爱 https://t.co/6RvkP8LE6t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2133830085342007726",
+        "name": "Rinko",
+        "pinned_tweet_id": "2131892650597077093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 843,
+          "following_count": 772,
+          "like_count": 19099,
+          "listed_count": 1,
+          "media_count": 212,
+          "tweet_count": 9052
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-30T08:34:48.000Z",
+        "description": "🌱🍀🍃🌵💚\n｜画@woyaosleep444💚｜好读友@Rfy1017💚｜好朋友@Acmduemsks💚｜备用@flyonfloor💚",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 8,
+                "username": "woyaosleep444"
+              },
+              {
+                "end": 35,
+                "start": 27,
+                "username": "Rfy1017"
+              },
+              {
+                "end": 51,
+                "start": 40,
+                "username": "Acmduemsks"
+              },
+              {
+                "end": 66,
+                "start": 55,
+                "username": "flyonfloor"
+              }
+            ]
+          }
+        },
+        "id": "1244543552652054528",
+        "is_identity_verified": false,
+        "location": "Silent Hill",
+        "most_recent_tweet_id": "2133806416612016253",
+        "name": "冰冷電子魚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1244543552652054528/1778293640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066084271341842432/5hKNs9Kr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5484,
+          "following_count": 561,
+          "like_count": 15719,
+          "listed_count": 11,
+          "media_count": 977,
+          "tweet_count": 14884
+        },
+        "url": "",
+        "username": "Fisssh712",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T17:27:10.000Z",
+        "description": "世界还有很多值得我们逃避的东西",
+        "id": "1243590342911410176",
+        "is_identity_verified": false,
+        "location": "互联网是没有距离的",
+        "most_recent_tweet_id": "2133795927798448344",
+        "name": "饼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243590342911410176/1762679177",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043756949473497088/uBMN18oS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 1596,
+          "like_count": 84827,
+          "listed_count": 2,
+          "media_count": 142,
+          "tweet_count": 6252
+        },
+        "url": "",
+        "username": "pancakepchan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

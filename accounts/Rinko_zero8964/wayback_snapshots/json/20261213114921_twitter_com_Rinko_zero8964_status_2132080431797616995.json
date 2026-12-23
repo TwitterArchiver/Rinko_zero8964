@@ -1,0 +1,560 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2132080431797616995",
+    "created_at": "2026-12-13T11:49:21.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T12:49:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132080431797616995"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2082842023049216000",
+          "start": 3,
+          "username": "2_haru_ovo"
+        },
+        {
+          "end": 73,
+          "id": "2096223528777596928",
+          "start": 62,
+          "username": "3_haru_ovo"
+        }
+      ],
+      "urls": [
+        {
+          "description": "NGL: Anonymous Q&A",
+          "display_url": "ngl.link/haruru66875",
+          "end": 135,
+          "expanded_url": "https://ngl.link/haruru66875",
+          "images": [
+            {
+              "height": 785,
+              "url": "https://pbs.twimg.com/news_img/2132016399568760832/Q2K4WJjb?format=jpg&name=orig",
+              "width": 1500
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2132016399568760832/Q2K4WJjb?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 112,
+          "status": 200,
+          "title": "@haruru: Send me anonymous messages!",
+          "unwound_url": "https://ngl.link/haruru66875",
+          "url": "https://t.co/Eaj60Iiq0R"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132080431797616995",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132016349073567962",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @2_haru_ovo: 你好！我是未成椿/haruです₍ᐢ..ᐢ₎♡\nメンへラ｜双相｜♀｜泛｜全性别友好｜🔪🩸\n备用@3_haru_ovo\n喜欢我请打钱谢谢喵 多高p别骂我\n互fo互转请dm 长期接塔罗请支持\n提问箱https://t.co/Eaj60Iiq0R\n最喜欢…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1037,
+        "media_key": "3_2132016236125196288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxeImbkAAwN5b.jpg",
+        "width": 1037
+      },
+      {
+        "height": 2320,
+        "media_key": "3_2132016245218373632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxeqeacAAD7Qx.jpg",
+        "width": 2320
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2132016260691238912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxfkHboAAP7aE.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2304,
+        "media_key": "3_2132016289699028992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxhQLbYAA2VPK.jpg",
+        "width": 3068
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2132016312146939904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxijzbUAA1VTn.jpg",
+        "width": 1500
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2132016329523974144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxjkib0AAAPMD.jpg",
+        "width": 1500
+      },
+      {
+        "height": 744,
+        "media_key": "3_2132016342173941760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZZxkTqbAAAsQya.jpg",
+        "width": 1500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2132080431797616995",
+        "created_at": "2026-12-13T11:49:21.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T12:49:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132080431797616995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2082842023049216000",
+              "start": 3,
+              "username": "2_haru_ovo"
+            },
+            {
+              "end": 73,
+              "id": "2096223528777596928",
+              "start": 62,
+              "username": "3_haru_ovo"
+            }
+          ],
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/haruru66875",
+              "end": 135,
+              "expanded_url": "https://ngl.link/haruru66875",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2132016399568760832/Q2K4WJjb?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132016399568760832/Q2K4WJjb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 112,
+              "status": 200,
+              "title": "@haruru: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/haruru66875",
+              "url": "https://t.co/Eaj60Iiq0R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132080431797616995",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132016349073567962",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @2_haru_ovo: 你好！我是未成椿/haruです₍ᐢ..ᐢ₎♡\nメンへラ｜双相｜♀｜泛｜全性别友好｜🔪🩸\n备用@3_haru_ovo\n喜欢我请打钱谢谢喵 多高p别骂我\n互fo互转请dm 长期接塔罗请支持\n提问箱https://t.co/Eaj60Iiq0R\n最喜欢…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132016236125196288",
+            "3_2132016245218373632",
+            "3_2132016260691238912",
+            "3_2132016289699028992",
+            "3_2132016312146939904",
+            "3_2132016329523974144",
+            "3_2132016342173941760"
+          ]
+        },
+        "author_id": "2082842023049216000",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132016349073567962",
+        "created_at": "2026-12-13T07:34:43.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T08:34:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132016349073567962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 57,
+              "id": "2096223528777596928",
+              "start": 46,
+              "username": "3_haru_ovo"
+            }
+          ],
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/haruru66875",
+              "end": 119,
+              "expanded_url": "https://ngl.link/haruru66875",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2132016399568760832/Q2K4WJjb?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132016399568760832/Q2K4WJjb?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 96,
+              "status": 200,
+              "title": "@haruru: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/haruru66875",
+              "url": "https://t.co/Eaj60Iiq0R"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/1",
+              "media_key": "3_2132016236125196288",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/2",
+              "media_key": "3_2132016245218373632",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/3",
+              "media_key": "3_2132016260691238912",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/4",
+              "media_key": "3_2132016289699028992",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/5",
+              "media_key": "3_2132016312146939904",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/6",
+              "media_key": "3_2132016329523974144",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            },
+            {
+              "display_url": "pic.x.com/DTnBfvkrUE",
+              "end": 159,
+              "expanded_url": "https://x.com/2_haru_ovo/status/2132016349073567962/photo/7",
+              "media_key": "3_2132016342173941760",
+              "start": 136,
+              "url": "https://t.co/DTnBfvkrUE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132016349073567962",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2132016236125196288"
+          },
+          {
+            "media_key": "3_2132016245218373632"
+          },
+          {
+            "media_key": "3_2132016260691238912"
+          },
+          {
+            "media_key": "3_2132016289699028992"
+          },
+          {
+            "media_key": "3_2132016312146939904"
+          },
+          {
+            "media_key": "3_2132016329523974144"
+          },
+          {
+            "media_key": "3_2132016342173941760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 431,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "你好！我是未成椿/haruです₍ᐢ..ᐢ₎♡\nメンへラ｜双相｜♀｜泛｜全性别友好｜🔪🩸\n备用@3_haru_ovo\n喜欢我请打钱谢谢喵 多高p别骂我\n互fo互转请dm 长期接塔罗请支持\n提问箱https://t.co/Eaj60Iiq0R\n最喜欢玩游戏和刷点兔兔meme https://t.co/DTnBfvkrUE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2132080431797616995",
+        "name": "Rinko",
+        "pinned_tweet_id": "2131892650597077093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 833,
+          "following_count": 759,
+          "like_count": 18799,
+          "listed_count": 1,
+          "media_count": 207,
+          "tweet_count": 8987
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T14:54:13.000Z",
+        "description": "我是未成椿 互fo查属性 互转请dm\nメンへラ｜全性别友好｜🔪🩸\n 备用@3_haru_ovo 闺蜜@tuantuan_oxo\n喜欢我请打钱谢谢",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 36,
+                "username": "3_haru_ovo"
+              },
+              {
+                "end": 63,
+                "start": 50,
+                "username": "tuantuan_oxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/haruru66875",
+                "end": 23,
+                "expanded_url": "https://ngl.link/haruru66875",
+                "start": 0,
+                "url": "https://t.co/bqC9cQ2lgD"
+              }
+            ]
+          }
+        },
+        "id": "2082842023049216000",
+        "is_identity_verified": false,
+        "location": "长期接塔罗 20一问200包月",
+        "most_recent_tweet_id": "2132043567753498925",
+        "name": "はる",
+        "pinned_tweet_id": "2132016349073567962",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082842023049216000/1793080659",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132012652146925568/yshbojFR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 485,
+          "following_count": 151,
+          "like_count": 1314,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 1431
+        },
+        "url": "https://t.co/bqC9cQ2lgD",
+        "username": "2_haru_ovo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-05T13:07:21.000Z",
+        "description": "多暴言\n @2_haru_ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 5,
+                "username": "2_haru_ovo"
+              }
+            ]
+          }
+        },
+        "id": "2096223528777596928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128637563330347117",
+        "name": "♡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096223528777596928/1791815036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126151391848906752/ZpSW2v3T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 47,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 13
+        },
+        "url": "",
+        "username": "3_haru_ovo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

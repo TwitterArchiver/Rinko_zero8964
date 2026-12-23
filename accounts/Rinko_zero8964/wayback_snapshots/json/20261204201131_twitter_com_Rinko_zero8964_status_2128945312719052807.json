@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2128808713616261587",
+    "created_at": "2026-12-04T20:11:31.000Z",
+    "display_text_range": [
+      23,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T21:11:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128945312719052807"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1837114188046684161",
+          "start": 0,
+          "username": "winterfruit_1"
+        },
+        {
+          "end": 22,
+          "id": "1654908701772496896",
+          "start": 15,
+          "username": "AmeBOT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128945312719052807",
+    "in_reply_to_user_id": "1837114188046684161",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128808713616261587",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@winterfruit_1 @AmeBOT 老大我们不是玩梗吗这次真的吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2128808713616261587",
+        "created_at": "2026-12-04T20:11:31.000Z",
+        "display_text_range": [
+          23,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T21:11:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128945312719052807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1837114188046684161",
+              "start": 0,
+              "username": "winterfruit_1"
+            },
+            {
+              "end": 22,
+              "id": "1654908701772496896",
+              "start": 15,
+              "username": "AmeBOT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128945312719052807",
+        "in_reply_to_user_id": "1837114188046684161",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128808713616261587",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@winterfruit_1 @AmeBOT 老大我们不是玩梗吗这次真的吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1837114188046684161",
+        "conversation_id": "2128808713616261587",
+        "created_at": "2026-12-04T11:08:43.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T12:08:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128808713616261587"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128808713616261587",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6802,
+          "like_count": 154,
+          "quote_count": 1,
+          "reply_count": 34,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "居然在跨年前谈上了!!!\n对象好萌 呜呜呜呜好喜欢她她好可爱\n呜呜呜终于体验到谈恋爱的感觉了\n好开心啊啊啊啊\n开心^ ^"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2128945312719052807",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 814,
+          "following_count": 740,
+          "like_count": 18468,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8906
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-20T12:59:07.000Z",
+        "description": "此人是Winit\n璟江别 @cy79p 香香梨 @K1ku21_\n圣虹夏 @Nijika_Dark2\n我的行为都是@pity0921指使的",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 13,
+                "username": "cy79p"
+              },
+              {
+                "end": 32,
+                "start": 24,
+                "username": "K1ku21_"
+              },
+              {
+                "end": 50,
+                "start": 37,
+                "username": "Nijika_Dark2"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "pity0921"
+              }
+            ]
+          }
+        },
+        "id": "1837114188046684161",
+        "is_identity_verified": false,
+        "location": "夏",
+        "most_recent_tweet_id": "2128861964596310359",
+        "name": "Winit420",
+        "pinned_tweet_id": "2109639154531442746",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1837114188046684161/1769238937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121970292792946688/DjpHkudq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2827,
+          "following_count": 1401,
+          "like_count": 46547,
+          "listed_count": 7,
+          "media_count": 2111,
+          "tweet_count": 15082
+        },
+        "url": "",
+        "username": "winterfruit_1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-06T17:59:27.000Z",
+        "description": "当你点进我的主页时，你就已经点进了我的主页\n我宝宝@kurumifafa",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 25,
+                "username": "kurumifafa"
+              }
+            ]
+          }
+        },
+        "id": "1654908701772496896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128934998832988503",
+        "name": "Amenotes",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1654908701772496896/1771617297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128935814054785024/DHR5a4aR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4980,
+          "following_count": 1084,
+          "like_count": 23474,
+          "listed_count": 7,
+          "media_count": 73,
+          "tweet_count": 4116
+        },
+        "url": "",
+        "username": "AmeBOT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

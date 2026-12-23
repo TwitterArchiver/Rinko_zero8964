@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2132727452409741802",
+    "created_at": "2026-12-16T08:54:40.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T09:54:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133123634713788797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1689637436840873984",
+          "start": 0,
+          "username": "wei_te64608"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133123634713788797",
+    "in_reply_to_user_id": "1689637436840873984",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133122448392675506",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wei_te64608 ✅"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2132727452409741802",
+        "created_at": "2026-12-16T08:54:40.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T09:54:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133123634713788797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1689637436840873984",
+              "start": 0,
+              "username": "wei_te64608"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133123634713788797",
+        "in_reply_to_user_id": "1689637436840873984",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133122448392675506",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wei_te64608 ✅"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1689637436840873984",
+        "conversation_id": "2132727452409741802",
+        "created_at": "2026-12-16T08:49:57.000Z",
+        "display_text_range": [
+          16,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T09:49:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133122448392675506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1849043039496617984",
+              "start": 0,
+              "username": "Rinko_zero8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133122448392675506",
+        "in_reply_to_user_id": "1849043039496617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132727452409741802",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rinko_zero8964 愛喜！這個版本的是不是只有日本本土有賣的呀？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2133123634713788797",
+        "name": "Rinko",
+        "pinned_tweet_id": "2131892650597077093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 837,
+          "following_count": 764,
+          "like_count": 18990,
+          "listed_count": 1,
+          "media_count": 210,
+          "tweet_count": 9028
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-10T14:00:13.000Z",
+        "description": "本人是一個十分友好的中國人，喜歡プロセカ，興趣愛好是畫畫，東亞文化愛好者🛕☯️⛩️，日語學習中",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/siweite96?dlrf…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/siweite96?dlrf=MXFua2FpMGo2bnk4Mw%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/EFpQDfocTB"
+              }
+            ]
+          }
+        },
+        "id": "1689637436840873984",
+        "is_identity_verified": false,
+        "location": "中華民國",
+        "most_recent_tweet_id": "2133122448392675506",
+        "name": "橘玖橙❂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1689637436840873984/1744252164",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131275586857533440/H8LMhRBi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 127,
+          "like_count": 1363,
+          "listed_count": 0,
+          "media_count": 113,
+          "tweet_count": 1242
+        },
+        "url": "https://t.co/EFpQDfocTB",
+        "username": "wei_te64608",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

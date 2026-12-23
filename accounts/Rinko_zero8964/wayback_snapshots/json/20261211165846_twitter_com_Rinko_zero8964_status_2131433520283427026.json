@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2131418483783237692",
+    "created_at": "2026-12-11T16:58:46.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T17:58:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131433520283427026"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1599012090517540869",
+          "start": 0,
+          "username": "mgpzloveforever"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131433520283427026",
+    "in_reply_to_user_id": "1599012090517540869",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131418483783237692",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mgpzloveforever 😱不舒服早点去医院啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2376,
+        "media_key": "3_2131418456717479937",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRRyyxbUAEXz9P.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2376,
+        "media_key": "3_2131418465886244864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRRzU7bkAALMS9.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2376,
+        "media_key": "3_2131418475445026816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZRRz4ibAAAT55G.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2131418483783237692",
+        "created_at": "2026-12-11T16:58:46.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T17:58:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131433520283427026"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1599012090517540869",
+              "start": 0,
+              "username": "mgpzloveforever"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131433520283427026",
+        "in_reply_to_user_id": "1599012090517540869",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131418483783237692",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mgpzloveforever 😱不舒服早点去医院啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131418456717479937",
+            "3_2131418465886244864",
+            "3_2131418475445026816"
+          ]
+        },
+        "author_id": "1599012090517540869",
+        "conversation_id": "2131418483783237692",
+        "created_at": "2026-12-11T15:59:01.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T16:59:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131418483783237692"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/maL3hH1hIT",
+              "end": 42,
+              "expanded_url": "https://x.com/mgpzloveforever/status/2131418483783237692/photo/1",
+              "media_key": "3_2131418456717479937",
+              "start": 19,
+              "url": "https://t.co/maL3hH1hIT"
+            },
+            {
+              "display_url": "pic.x.com/maL3hH1hIT",
+              "end": 42,
+              "expanded_url": "https://x.com/mgpzloveforever/status/2131418483783237692/photo/2",
+              "media_key": "3_2131418465886244864",
+              "start": 19,
+              "url": "https://t.co/maL3hH1hIT"
+            },
+            {
+              "display_url": "pic.x.com/maL3hH1hIT",
+              "end": 42,
+              "expanded_url": "https://x.com/mgpzloveforever/status/2131418483783237692/photo/3",
+              "media_key": "3_2131418475445026816",
+              "start": 19,
+              "url": "https://t.co/maL3hH1hIT"
+            },
+            {
+              "display_url": "x.com/mgpzloveforeve…",
+              "end": 66,
+              "expanded_url": "https://twitter.com/mgpzloveforever/status/2131197638624305171",
+              "start": 43,
+              "url": "https://t.co/BynvknRyR4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131418483783237692",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131418456717479937"
+          },
+          {
+            "media_key": "3_2131418465886244864"
+          },
+          {
+            "media_key": "3_2131418475445026816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 197,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131197638624305171",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好想死啊我操虽然是豆包但是我真的怕了 https://t.co/maL3hH1hIT https://t.co/BynvknRyR4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2131433520283427026",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 757,
+          "like_count": 18717,
+          "listed_count": 1,
+          "media_count": 204,
+          "tweet_count": 8964
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2131419298916921571",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2128017927341576293",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3079,
+          "following_count": 1366,
+          "like_count": 37434,
+          "listed_count": 7,
+          "media_count": 1307,
+          "tweet_count": 12166
+        },
+        "url": "",
+        "username": "mgpzloveforever",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

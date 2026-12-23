@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133656067246551041"
+      ],
+      "media_source_tweet_id": [
+        "2133656071239565336"
+      ]
+    },
+    "author_id": "1849043039496617984",
+    "conversation_id": "2133864710340764010",
+    "created_at": "2026-12-18T09:59:26.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T10:59:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133864710340764010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1956460355174998016",
+          "start": 3,
+          "username": "Not_Fritz_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7MBd5CA0b5",
+          "end": 52,
+          "expanded_url": "https://x.com/Not_Fritz_/status/2133656071239565336/photo/1",
+          "media_key": "3_2133656067246551041",
+          "start": 29,
+          "url": "https://t.co/7MBd5CA0b5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133864710340764010",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2133656067246551041"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1768
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133656071239565336",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Not_Fritz_: Need a drink https://t.co/7MBd5CA0b5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1436,
+        "media_key": "3_2133656067246551041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZxE43kWcAExX4V.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133656067246551041"
+          ],
+          "media_source_tweet_id": [
+            "2133656071239565336"
+          ]
+        },
+        "author_id": "1849043039496617984",
+        "conversation_id": "2133864710340764010",
+        "created_at": "2026-12-18T09:59:26.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T10:59:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133864710340764010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1956460355174998016",
+              "start": 3,
+              "username": "Not_Fritz_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7MBd5CA0b5",
+              "end": 52,
+              "expanded_url": "https://x.com/Not_Fritz_/status/2133656071239565336/photo/1",
+              "media_key": "3_2133656067246551041",
+              "start": 29,
+              "url": "https://t.co/7MBd5CA0b5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133864710340764010",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133656067246551041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1768
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133656071239565336",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Not_Fritz_: Need a drink https://t.co/7MBd5CA0b5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133656067246551041"
+          ]
+        },
+        "author_id": "1956460355174998016",
+        "conversation_id": "2133656071239565336",
+        "created_at": "2026-12-17T20:10:23.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T21:10:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133656071239565336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7MBd5CA0b5",
+              "end": 36,
+              "expanded_url": "https://x.com/Not_Fritz_/status/2133656071239565336/photo/1",
+              "media_key": "3_2133656067246551041",
+              "start": 13,
+              "url": "https://t.co/7MBd5CA0b5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133656071239565336",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133656067246551041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1049,
+          "impression_count": 88465,
+          "like_count": 13418,
+          "quote_count": 18,
+          "reply_count": 45,
+          "retweet_count": 1768
+        },
+        "reply_settings": "everyone",
+        "text": "Need a drink https://t.co/7MBd5CA0b5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2133864710340764010",
+        "name": "Rinko",
+        "pinned_tweet_id": "2131892650597077093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 843,
+          "following_count": 773,
+          "like_count": 19163,
+          "listed_count": 1,
+          "media_count": 213,
+          "tweet_count": 9066
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-15T20:58:04.000Z",
+        "description": "Hispanic (🇪🇸🇲🇽&🇺🇸) daily dose of Girls' Last Tour content, will occasionally post other things • priv: @Fritz_Private_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 103,
+                "username": "Fritz_Private_"
+              }
+            ]
+          }
+        },
+        "id": "1956460355174998016",
+        "is_identity_verified": false,
+        "location": "age: 19",
+        "most_recent_tweet_id": "2133753187718791590",
+        "name": "𝙵𝚛𝚒𝚝𝚣",
+        "pinned_tweet_id": "2080137486236348508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956460355174998016/1797340318",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125740647856402432/Onyf5KQD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7786,
+          "following_count": 796,
+          "like_count": 32929,
+          "listed_count": 24,
+          "media_count": 3015,
+          "tweet_count": 9955
+        },
+        "url": "",
+        "username": "Not_Fritz_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

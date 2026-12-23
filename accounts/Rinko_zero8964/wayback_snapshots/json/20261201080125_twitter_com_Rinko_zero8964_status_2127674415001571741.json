@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2127481623360966787",
+    "created_at": "2026-12-01T08:01:25.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T09:01:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127674415001571741"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1599012090517540869",
+          "start": 0,
+          "username": "loveforeversfy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127674415001571741",
+    "in_reply_to_user_id": "1599012090517540869",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127481623360966787",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@loveforeversfy 打派的下场"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2472,
+        "media_key": "3_2127481598933336064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZVPgqaAAAsYNK.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2127481605069721600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZVP3hb0AAYLvE.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2436,
+        "media_key": "3_2127481611222753280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZVQOcboAAH01W.jpg",
+        "width": 1080
+      },
+      {
+        "height": 3033,
+        "media_key": "3_2127481617291911168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZVQlDboAA1KTk.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2127481623360966787",
+        "created_at": "2026-12-01T08:01:25.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T09:01:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127674415001571741"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1599012090517540869",
+              "start": 0,
+              "username": "loveforeversfy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127674415001571741",
+        "in_reply_to_user_id": "1599012090517540869",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127481623360966787",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@loveforeversfy 打派的下场"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127481598933336064",
+            "3_2127481605069721600",
+            "3_2127481611222753280",
+            "3_2127481617291911168"
+          ]
+        },
+        "author_id": "1599012090517540869",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127481623360966787",
+        "created_at": "2026-11-30T19:15:20.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:15:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127481623360966787"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RLp9Nea4oz",
+              "end": 48,
+              "expanded_url": "https://x.com/loveforeversfy/status/2127481623360966787/photo/1",
+              "media_key": "3_2127481598933336064",
+              "start": 25,
+              "url": "https://t.co/RLp9Nea4oz"
+            },
+            {
+              "display_url": "pic.x.com/RLp9Nea4oz",
+              "end": 48,
+              "expanded_url": "https://x.com/loveforeversfy/status/2127481623360966787/photo/2",
+              "media_key": "3_2127481605069721600",
+              "start": 25,
+              "url": "https://t.co/RLp9Nea4oz"
+            },
+            {
+              "display_url": "pic.x.com/RLp9Nea4oz",
+              "end": 48,
+              "expanded_url": "https://x.com/loveforeversfy/status/2127481623360966787/photo/3",
+              "media_key": "3_2127481611222753280",
+              "start": 25,
+              "url": "https://t.co/RLp9Nea4oz"
+            },
+            {
+              "display_url": "pic.x.com/RLp9Nea4oz",
+              "end": 48,
+              "expanded_url": "https://x.com/loveforeversfy/status/2127481623360966787/photo/4",
+              "media_key": "3_2127481617291911168",
+              "start": 25,
+              "url": "https://t.co/RLp9Nea4oz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127481623360966787",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127481598933336064"
+          },
+          {
+            "media_key": "3_2127481605069721600"
+          },
+          {
+            "media_key": "3_2127481611222753280"
+          },
+          {
+            "media_key": "3_2127481617291911168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 671,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想象一下你终于吃出来了内幻但是看到的全是这些东西 https://t.co/RLp9Nea4oz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2127674415001571741",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 736,
+          "like_count": 18334,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 8880
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-03T12:06:13.000Z",
+        "description": "严重脑残｜enby｜🚪67",
+        "id": "1599012090517540869",
+        "is_identity_verified": false,
+        "location": "不存在",
+        "most_recent_tweet_id": "2127638572148916283",
+        "name": "蘑菇盆栽🍄",
+        "pinned_tweet_id": "2068997025849647511",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599012090517540869/1765988501",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000518712626229248/-YPIFnC8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3035,
+          "following_count": 1363,
+          "like_count": 37217,
+          "listed_count": 7,
+          "media_count": 1299,
+          "tweet_count": 12023
+        },
+        "url": "",
+        "username": "loveforeversfy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2127019740267000128",
+    "created_at": "2026-12-02T07:58:46.000Z",
+    "display_text_range": [
+      25,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:58:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128036136945856928"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1695830828461514752",
+          "start": 0,
+          "username": "4EVERSCARA"
+        },
+        {
+          "end": 24,
+          "id": "1843718242621370371",
+          "start": 12,
+          "username": "hiruhikaria"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128036136945856928",
+    "in_reply_to_user_id": "1695830828461514752",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128036036697862398",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@4EVERSCARA @hiruhikaria ohno…抱抱"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2128036036697862398].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2128036036697862398",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2128036036697862398"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2127019740267000128",
+        "created_at": "2026-12-02T07:58:46.000Z",
+        "display_text_range": [
+          25,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:58:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128036136945856928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1695830828461514752",
+              "start": 0,
+              "username": "4EVERSCARA"
+            },
+            {
+              "end": 24,
+              "id": "1843718242621370371",
+              "start": 12,
+              "username": "hiruhikaria"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128036136945856928",
+        "in_reply_to_user_id": "1695830828461514752",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128036036697862398",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4EVERSCARA @hiruhikaria ohno…抱抱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2128036136945856928",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 737,
+          "like_count": 18383,
+          "listed_count": 1,
+          "media_count": 202,
+          "tweet_count": 8891
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-27T16:09:20.000Z",
+        "description": "Eternal❄️碎碎念💤",
+        "id": "1695830828461514752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2100584041590509714",
+        "name": "don7w4stemy1ov3",
+        "pinned_tweet_id": "2126271277002526757",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1695830828461514752/1792991235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126213585978494976/fjPT7Oau_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 206,
+          "like_count": 5364,
+          "listed_count": 1,
+          "media_count": 265,
+          "tweet_count": 2044
+        },
+        "url": "",
+        "username": "4EVERSCARA",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T18:21:07.000Z",
+        "description": "感谢您在茫茫人海中看见我(*´꒳`*)\n我是光，id叫ヒカリ、ア！（hikari，\n啊！）是想让人有一种惊叹的感觉ww\n我07/身心女/偶尔od/戒割快两年啦！\n我有对象呀カレシいますUwU\n谢谢你们的喜欢，我爱你们耶👾成分相同秒互fo（除非推特没给我提醒）\n中文🆗日本語下手🥲English very poor",
+        "id": "1843718242621370371",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2127981559634620677",
+        "name": "HikariA",
+        "pinned_tweet_id": "2091474006528360668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843718242621370371/1795169733",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123715330241675264/ZJGAjynf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 492,
+          "following_count": 189,
+          "like_count": 5887,
+          "listed_count": 4,
+          "media_count": 260,
+          "tweet_count": 1474
+        },
+        "url": "",
+        "username": "hiruhikaria",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

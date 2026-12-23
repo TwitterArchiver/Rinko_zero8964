@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2129322993205842071",
+    "created_at": "2026-12-06T17:45:12.000Z",
+    "display_text_range": [
+      21,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T18:45:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129633267997675627"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1479730386431545346",
+          "start": 0,
+          "username": "frngov"
+        },
+        {
+          "end": 20,
+          "id": "1996177553422520320",
+          "start": 8,
+          "username": "AydenW42638"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129633267997675627",
+    "in_reply_to_user_id": "1479730386431545346",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129539525861065096",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@frngov @AydenW42638 神他妈外币，你要真烧了你就发你烧外币证据，破黄纸算什外币"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2032,
+        "media_key": "3_2129539510530969600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2k5uxbkAAHu5c.jpg",
+        "width": 3048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2129322993205842071",
+        "created_at": "2026-12-06T17:45:12.000Z",
+        "display_text_range": [
+          21,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:45:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129633267997675627"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1479730386431545346",
+              "start": 0,
+              "username": "frngov"
+            },
+            {
+              "end": 20,
+              "id": "1996177553422520320",
+              "start": 8,
+              "username": "AydenW42638"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129633267997675627",
+        "in_reply_to_user_id": "1479730386431545346",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129539525861065096",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@frngov @AydenW42638 神他妈外币，你要真烧了你就发你烧外币证据，破黄纸算什外币"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129539510530969600"
+          ]
+        },
+        "author_id": "1479730386431545346",
+        "conversation_id": "2129322993205842071",
+        "created_at": "2026-12-06T11:32:42.000Z",
+        "display_text_range": [
+          29,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T12:32:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129539525861065096"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1849043039496617984",
+              "start": 0,
+              "username": "Rinko_zero8964"
+            },
+            {
+              "end": 28,
+              "id": "1996177553422520320",
+              "start": 16,
+              "username": "AydenW42638"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y6WtvEgIPu",
+              "end": 109,
+              "expanded_url": "https://x.com/frngov/status/2129539525861065096/photo/1",
+              "media_key": "3_2129539510530969600",
+              "start": 86,
+              "url": "https://t.co/Y6WtvEgIPu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129539525861065096",
+        "in_reply_to_user_id": "1849043039496617984",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129539510530969600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129502001612611823",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rinko_zero8964 @AydenW42638 千雪：我倒是想，烧完再给我自己烧进去了咋整啊,我只能按aiko说的烧点外币过去了，就是不知道烧外币发出来违不违法 https://t.co/Y6WtvEgIPu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2129633267997675627",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 824,
+          "following_count": 748,
+          "like_count": 18500,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8918
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-08T08:23:35.000Z",
+        "description": "雌二喵聯邦共和國｜Federal Republic of Nyastradiol 🐾\n以自我認定、尊嚴與平等為核心的微國家。\n跨性別友善・LGBTQ+共融・接納多重國籍 🏳️‍⚧️🏳️‍🌈\n守護每一份不同，讓每一種自我都有歸屬。\n以你認定的名字，書寫屬於自己的身份。\n歡迎認識聯邦，與我們一起建立溫柔而自由的社群",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "frngov.org",
+                "end": 23,
+                "expanded_url": "http://frngov.org",
+                "start": 0,
+                "url": "https://t.co/RkrYY1cVef"
+              }
+            ]
+          }
+        },
+        "id": "1479730386431545346",
+        "is_identity_verified": false,
+        "location": "中国（及港澳台）",
+        "most_recent_tweet_id": "2129539525861065096",
+        "name": "雌二喵聯邦共和國|Federal Republic of Nyastradiol",
+        "pinned_tweet_id": "2119425115213660170",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1479730386431545346/1795273581",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124111993892454401/WwJ6QbcC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8611,
+          "following_count": 23,
+          "like_count": 16107,
+          "listed_count": 17,
+          "media_count": 11,
+          "tweet_count": 74
+        },
+        "url": "https://t.co/RkrYY1cVef",
+        "username": "frngov",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-03T11:20:00.000Z",
+        "description": "Eng/cn/扶她~/赌狗😢/🚪88/已成年所有发布内容均自愿/赌狗实盘实录/线下可聊",
+        "id": "1996177553422520320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121497456898908303",
+        "name": "nekostar（接单版",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048418455985242112/CfKMqUUI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 877,
+          "following_count": 470,
+          "like_count": 3503,
+          "listed_count": 5,
+          "media_count": 109,
+          "tweet_count": 944
+        },
+        "url": "",
+        "username": "AydenW42638",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

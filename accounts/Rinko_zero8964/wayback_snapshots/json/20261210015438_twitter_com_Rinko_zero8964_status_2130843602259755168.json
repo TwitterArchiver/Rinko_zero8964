@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2130404575031271554",
+    "created_at": "2026-12-10T01:54:38.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T02:54:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130843602259755168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2077920728452853763",
+          "start": 0,
+          "username": "whw8964001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130843602259755168",
+    "in_reply_to_user_id": "2077920728452853763",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130671776107753938",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whw8964001 谢谢但是这是医用麻醉科开方我很安全"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2130404575031271554",
+        "created_at": "2026-12-10T01:54:38.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T02:54:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130843602259755168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2077920728452853763",
+              "start": 0,
+              "username": "whw8964001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130843602259755168",
+        "in_reply_to_user_id": "2077920728452853763",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130671776107753938",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whw8964001 谢谢但是这是医用麻醉科开方我很安全"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077920728452853763",
+        "conversation_id": "2130404575031271554",
+        "created_at": "2026-12-09T14:31:52.000Z",
+        "display_text_range": [
+          16,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:31:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130671776107753938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1849043039496617984",
+              "start": 0,
+              "username": "Rinko_zero8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130671776107753938",
+        "in_reply_to_user_id": "1849043039496617984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 106,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130404575031271554",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rinko_zero8964 纳洛酮注射，如果注射到10mg还没有缓解症状，那么应该重新考虑是否是阿片中毒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2130843602259755168",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 827,
+          "following_count": 753,
+          "like_count": 18615,
+          "listed_count": 1,
+          "media_count": 203,
+          "tweet_count": 8942
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-17T00:59:28.000Z",
+        "description": "07上半年丨无证不含糖丨MTF OR MTX丨中国特色健全丨疑似AuDHD BPD丨INFP-T丨强迫症癔症主体丨左派同志互fo丨分裂碎片化政治经济学 哲学丨oder丨🇹🇼🏳️‍🌈🎌丨💧🏳️‍⚧️🤚\n主人:@neko_catgod667 @misumikaede3\n认知功能障碍 言语障碍",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 118,
+                "start": 103,
+                "username": "neko_catgod667"
+              },
+              {
+                "end": 132,
+                "start": 119,
+                "username": "misumikaede3"
+              }
+            ]
+          }
+        },
+        "id": "2077920728452853763",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2130771645963157842",
+        "name": "偶然相遇的客体平田",
+        "pinned_tweet_id": "2114273836510441645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077920728452853763/1792900283",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117965208429985792/bouuNBV5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 141,
+          "following_count": 127,
+          "like_count": 1677,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 1316
+        },
+        "url": "",
+        "username": "whw8964001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

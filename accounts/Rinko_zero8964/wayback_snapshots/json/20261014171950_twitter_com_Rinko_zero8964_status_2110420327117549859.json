@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1849043039496617984",
+    "conversation_id": "2110420327117549859",
+    "created_at": "2026-10-14T17:19:50.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T18:19:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110420327117549859"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1958507577077342208",
+          "start": 3,
+          "username": "Vacue138950"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110420327117549859",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110257431112753264",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Vacue138950: dosewiki 中文翻译现在开放大众校对了！我们希望加速不同物质使用社区之间的知识共享\n\n之前中文站的翻译主要由少数几个人在后台审核，现已允许任何人直接提交翻译建议。\n\n——看到哪个术语翻得奇怪，点一下「建议改进翻译」，写下你认为更合适的译法…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1669,
+        "media_key": "3_2110257418747936768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkj8RUagAA6bho.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2258,
+        "media_key": "3_2110257418727002112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkj8RPbEAA35zP.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1945,
+        "media_key": "3_2110257418731151360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUkj8RQaYAA5Ryz.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849043039496617984",
+        "conversation_id": "2110420327117549859",
+        "created_at": "2026-10-14T17:19:50.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T18:19:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110420327117549859"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1958507577077342208",
+              "start": 3,
+              "username": "Vacue138950"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110420327117549859",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110257431112753264",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Vacue138950: dosewiki 中文翻译现在开放大众校对了！我们希望加速不同物质使用社区之间的知识共享\n\n之前中文站的翻译主要由少数几个人在后台审核，现已允许任何人直接提交翻译建议。\n\n——看到哪个术语翻得奇怪，点一下「建议改进翻译」，写下你认为更合适的译法…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110257418747936768",
+            "3_2110257418727002112",
+            "3_2110257418731151360"
+          ]
+        },
+        "author_id": "1958507577077342208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110257431112753264",
+        "created_at": "2026-10-14T06:32:32.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:32:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110257431112753264"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vbmkYWT5DM",
+              "end": 161,
+              "expanded_url": "https://x.com/Vacue138950/status/2110257431112753264/photo/1",
+              "media_key": "3_2110257418747936768",
+              "start": 138,
+              "url": "https://t.co/vbmkYWT5DM"
+            },
+            {
+              "display_url": "pic.x.com/vbmkYWT5DM",
+              "end": 161,
+              "expanded_url": "https://x.com/Vacue138950/status/2110257431112753264/photo/1",
+              "media_key": "3_2110257418727002112",
+              "start": 138,
+              "url": "https://t.co/vbmkYWT5DM"
+            },
+            {
+              "display_url": "pic.x.com/vbmkYWT5DM",
+              "end": 161,
+              "expanded_url": "https://x.com/Vacue138950/status/2110257431112753264/photo/1",
+              "media_key": "3_2110257418731151360",
+              "start": 138,
+              "url": "https://t.co/vbmkYWT5DM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110257431112753264",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110257418747936768"
+          },
+          {
+            "media_key": "3_2110257418727002112"
+          },
+          {
+            "media_key": "3_2110257418731151360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 648,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "dosewiki 中文翻译现在开放大众校对了！我们希望加速不同物质使用社区之间的知识共享\n\n之前中文站的翻译主要由少数几个人在后台审核，现已允许任何人直接提交翻译建议。\n\n——看到哪个术语翻得奇怪，点一下「建议改进翻译」，写下你认为更合适的译法就可以。😉😉\n\n链接会放评论区 https://t.co/vbmkYWT5DM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-10-23T10:59:58.000Z",
+        "description": "我思う、ゆえに我あり｜ 我是林子｜性別為無、｜寒くなってきたね……もう少しだけ、いい？｜intp-t｜ASD/OCD/焦虑障碍｜好妈妈们@Misakinae37 @loveforeversfy|bro @BelovedUren8964｜vico酱@vicoOci_Olvidar",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 68,
+                "username": "Misakinae37"
+              },
+              {
+                "end": 96,
+                "start": 81,
+                "username": "loveforeversfy"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "BelovedUren8964"
+              },
+              {
+                "end": 139,
+                "start": 123,
+                "username": "vicoOci_Olvidar"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/wakaba_rinko",
+                "end": 23,
+                "expanded_url": "https://ngl.link/wakaba_rinko",
+                "start": 0,
+                "url": "https://t.co/zWqK1n9jTI"
+              }
+            ]
+          }
+        },
+        "id": "1849043039496617984",
+        "is_identity_verified": false,
+        "location": "Ask me any u want→",
+        "most_recent_tweet_id": "2110420327117549859",
+        "name": "Rinko",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849043039496617984/1757547793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004661650092359680/DqSlreCz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 729,
+          "like_count": 17914,
+          "listed_count": 1,
+          "media_count": 197,
+          "tweet_count": 8779
+        },
+        "url": "https://t.co/zWqK1n9jTI",
+        "username": "Rinko_zero8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-21T12:32:55.000Z",
+        "description": "Cheminformatics & Biohacker | AuDHD/DID | enby | Signal VacueNexus.99 | Responsible Drug Use | 空宇回寰無駐形，道極荒墟不聞歌 | qpr: @Citrus_amara |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 131,
+                "start": 118,
+                "username": "Citrus_amara"
+              }
+            ]
+          }
+        },
+        "id": "1958507577077342208",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2110328153432547501",
+        "name": "Vacue",
+        "pinned_tweet_id": "1997401990079623617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1958507577077342208/1761901579",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1984602181870252032/K_zhtg0d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 810,
+          "like_count": 4237,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 1432
+        },
+        "url": "",
+        "username": "Vacue138950",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
